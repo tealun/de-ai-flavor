@@ -6,6 +6,17 @@ last_updated: 2026-12-28
 audience: 任何用户的 AI 助理
 description: |
   去 AI 味写作技能（v2 通用版）：写中文长文、短帖、播客稿、口播稿时使用，覆盖写前预防与写后过稿两道工序。凡产出要给人看的中文成稿，动笔前先读本技能，按十二类 AI 味病灶边写边避；交付前按过稿工序逐类扫、按密度分级处理，命中处按「改法」改掉或标出给用户拍板。结构为「通用内核 + 用户档案」：内核的病灶判据、素材纪律、判断分级、标题规则对任何用户成立；用户档案（references/user-profile-template.md）由使用者填自己的口头禅、判例与声音保护区。配套：分级词表 references/word-list.md、脱敏例子库 references/examples-general.md。触发词：写文章、写稿、改稿、过一遍、有没有 AI 味、去 AI 味、润色。
+display_name: 去AI味写作
+display_name_en: "De-AI Writing"
+description_zh: "去 AI 味写作技能：写中文长文、短帖、播客稿、口播稿时使用，覆盖写前预防与写后过稿两道工序。按十二类 AI 味病灶边写边避，交付前逐类扫描、按密度分级处理，命中处按改法改掉或标出给用户拍板。结构为通用内核加用户档案，配套分级词表与脱敏例子库。"
+description_en: "De-AI writing for Chinese drafts: long-form articles, short posts, podcast and voiceover scripts. Prevents AI-flavoured writing before drafting and audits finished drafts against twelve named flaw patterns, graded by density, with a graded word list, a sanitised example library, and a user-profile template for personal voice rules."
+examples_zh:
+  - "帮我把这篇稿子过一遍，看看有没有 AI 味"
+  - "帮我写一篇长文，写的时候就按去 AI 味的规矩来"
+examples_en:
+  - "Go through this draft and flag anything that reads like AI wrote it"
+  - "Write this article following the de-AI rules from the start"
+category: writing
 ---
 
 # 去 AI 味写作（de-ai-flavor）v2
